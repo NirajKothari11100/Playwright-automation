@@ -54,7 +54,7 @@ test('Verify that user is able to create expense', async ({ page }) => {
 */
 await expensepage.selectTransactionType('Expense')
 await expensepage.CreateExpesne('Create Niraj Exp')
-//await page.waitForTimeout(1000)
+//await page.waitForTimeout(10000)
 await expect(expensepage.Expensetoolbar).toBeVisible();
 }
 )
